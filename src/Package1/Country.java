@@ -10,8 +10,12 @@ public class Country {
         countryCode = counter++;
         countryName = "Zambia";
     }
-
-    public Country(double population) {
+    
+    public Country(String countryName, double population) {
+        if (population < 0) {
+            throw new IllegalArgumentException("Population cannot be negative");
+        }
+        this.countryName = countryName;
         this.population = population;
     }
 
