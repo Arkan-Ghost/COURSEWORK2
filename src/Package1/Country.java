@@ -8,10 +8,10 @@ public class Country {
 
     {
         countryCode = counter++;
-        countryName = "Zambia";
     }
 
-    public Country(double population) {
+    public Country(String countryName, double population) {
+        this.countryName = countryName;
         this.population = population;
     }
 
