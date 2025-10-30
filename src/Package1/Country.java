@@ -5,10 +5,12 @@ public class Country {
     private int countryCode;
     private String countryName;
     private double population;
+    private String continent;
 
     {
         countryCode = counter++;
         countryName = "Zambia";
+        continent = "Africa";
     }
 
     public Country(double population) {
@@ -23,5 +25,8 @@ public class Country {
     }
     public double getPopulation() {
         return population;
+    }
+    public String getContinent() {
+        return continent;
     }
 }
