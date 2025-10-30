@@ -26,4 +26,10 @@ public class Country {
     public double getPopulation() {
         return population;
     }
+
+    public String getCurrency() {
+        return currency;
+    }
+
+
 }
