@@ -22,5 +22,7 @@ public class Main {
         System.out.println("Result 4 -> Year: " + c4.getCountryCode() +
                 ", Country Name: " + c4.getCountryName() +
                 ", Population: " + c4.getPopulation());
+
+        System.out.println("Total countries created: " + Country.getTotalCountriesCreated());
     }
 }
