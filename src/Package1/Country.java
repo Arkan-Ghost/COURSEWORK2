@@ -24,4 +24,8 @@ public class Country {
     public double getPopulation() {
         return population;
     }
+
+    public static int getTotalCountriesCreated() {
+        return counter - 2021;
+    }
 }
